@@ -1,0 +1,76 @@
+
+
+/* ===== MOBILE ===== */
+@media (max-width: 768px) {
+  .innermaindiv {
+    min-width: 90%;
+    height: 92vh;
+  }
+
+  .heading {
+    font-size: 2.2rem;
+  }
+
+  #inputtodofield {
+    font-size: 1.2rem;
+  }
+
+  .addtaskbutton {
+    width: 60px;
+    font-size: 1.2rem;
+  }
+
+  .listitem {
+    font-size: 1.2rem;
+  }
+
+  .roundbtn {
+    height: 40px;
+    width: 45px;
+    font-size: 1.2rem;
+  }
+}
+
+/* ===== TABLET ===== */
+@media (min-width: 769px) {
+  .innermaindiv {
+    min-width: 420px;
+    height: 88vh;
+  }
+}
+
+/* ===== DESKTOP ===== */
+@media (min-width: 1024px) {
+  .innermaindiv {
+    max-width: 550px;
+    height: 85vh;
+  }
+
+  .heading {
+    font-size: 3.2rem;
+  }
+}
+
+/* ===== LARGE SCREENS ===== */
+@media (min-width: 1440px) {
+  .innermaindiv {
+    max-width: 650px;
+    height: 80vh;
+  }
+
+  .heading {
+    font-size: 3.6rem;
+  }
+}
+
+/* ===== EXTRA LARGE ===== */
+@media (min-width: 1920px) {
+  .innermaindiv {
+    max-width: 750px;
+    height: 75vh;
+  }
+
+  .heading {
+    font-size: 4rem;
+  }
+}
