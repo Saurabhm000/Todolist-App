@@ -83,7 +83,7 @@ const Todolist = () => {
     <>
       <div className="maindiv">
         <div className="innermaindiv">
-          <div className="heading"><h2>📝 To Do List</h2></div>
+          <div className="heading"><h2>📝 Notes Taker</h2></div>
           <form className="addtodo-input" onSubmit={(e) => {e.preventDefault(); getData();}}>
             <input type="text" id="inputtodofield" placeholder="Add a task..." value={data} onChange={(event)=> setData(event.target.value)} />
 
